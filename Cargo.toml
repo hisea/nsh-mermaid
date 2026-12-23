@@ -1,6 +1,6 @@
 [package]
 name = "nsh-mermaid"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 license = "MIT"
 description = "Mermaid diagrams as SVG for Native Shell apps."
@@ -11,5 +11,5 @@ keywords = ["nshm"]
 [workspace]
 
 [dependencies]
-nsh-core = "0.10.0"
+nsh-core = "0.10.1"
 merman = { version = "=0.12.5", default-features = false, features = ["all-diagrams", "svg", "layout-dagre", "layout-cytoscape", "layout-elk"] }
